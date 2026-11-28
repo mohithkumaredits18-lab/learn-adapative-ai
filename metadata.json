@@ -1,0 +1,6 @@
+{
+  "name": "LearnAdapt AI — Product Requirements & Technical Architecture",
+  "description": "Interactive Product Requirements Document and Technical Architecture module for LearnAdapt AI Adaptive Learning Content, covering student, teacher, and administrator requirements, workflows, React/Python/FastAPI/PostgreSQL stack research, interactive system architecture diagram, APIs, security, scalability, limitations, and references.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
